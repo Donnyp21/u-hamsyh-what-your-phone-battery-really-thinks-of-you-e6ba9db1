@@ -1,14 +1,15 @@
 """What Your Phone Battery Really Thinks of You.
 
 Revision (2026-12-14 radar run): kept the deadpan witness voice and
-the specific detail (214 sunset photos), sharpened the final clause
-into a threat the reader actually feels -- the photos die with it.
-25 words exactly, one line.
+the specific detail (214 sunset photos), replaced the passive
+hostage line with a direct ultimatum -- two clipped commands, then
+the threat the reader actually feels: the memories die with it.
+24 words, one line.
 """
 
 LINE = (
     "Three percent left, and you spent me on 214 photos of one sunset "
-    "you'll never post. I die as I lived: holding your memories hostage."
+    "you'll never post. Charger. Now. Or your memories die with me."
 )
 
 
